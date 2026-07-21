@@ -1,0 +1,16 @@
+# Compiled binaries
+*.exe
+*.out
+banking
+
+# Object files
+*.o
+*.obj
+
+# Runtime data file (generated when the program runs)
+accounts.txt
+
+# IDE/editor files
+.vscode/
+*.suo
+*.user
